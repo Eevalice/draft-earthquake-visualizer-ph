@@ -72,7 +72,7 @@ const MapPage = () => {
           zoom: 6,
         }}
         style={{ width: "100%", height: "100vh" }}
-        mapStyle={`https://api.maptiler.com/maps/streets-v2/style.json?key=${key}`}
+        mapStyle={`https://api.maptiler.com/maps/33fe9d1f-7f23-4173-b4fa-92771759984f/style.json?key=${key}`}
       >
         <NavigationControl style={{ backgroundColor: "#020202a0" }} />
         <Togglers
